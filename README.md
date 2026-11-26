@@ -12,7 +12,7 @@
 </div>
 
 
-ê°Å¸âË **Guia visual (landing + passo a passo):** [inematds.github.io/os-coach](https://inematds.github.io/os-coach/)
+ê°Å¸âË **Guia visual (landing + passo a passo):** [linnoff88-dev.github.io/arckhe-os-coach](https://linnoff88-dev.github.io/arckhe-/)
 
 > **O que êÂ© isto, em uma frase:** uma skill do Claude Code que pega na sua mêÂ£o e te guia, passo a passo, na construêÂ§êÂ£o do seu prêÂ³prio **OS agêÂªntico** (um sistema operacional feito de arquivos, que entende o seu objetivo e trabalha por vocêÂª), uma camada de cada vez, dentro de qualquer pasta. VocêÂª nêÂ£o precisa saber programar. A skill faz o trabalho têÂ©cnico. VocêÂª sêÂ³ toma as decisêÂµes.
 
@@ -74,15 +74,15 @@ VocêÂª dêÂ¡ sempre sêÂ³ um pequeno passo por vez. O treinador faz
 
 ## Novidades de outubro de 2026
 
-As seis camadas sêÂ£o as mesmas. O treino e a auditoria passaram a cobrar o que o ecossistema INEMA aprendeu desde junho:
+As seis camadas sêÂ£o as mesmas. O treino e a auditoria passaram a cobrar o que o ecossistema ARCKHÉ aprendeu desde junho:
 
 - **Identidade portêÂ¡til e que aprende:** `AGENTS.md` para o Codex e outros agentes lerem o mesmo OS, e as seêÂ§êÂµes `## Self-learning` + `## Lessons` no `CLAUDE.md` (cada correêÂ§êÂ£o vira regra de uma linha).
 - **Substrato que atravessa sessêÂµes:** `context/current-state.md`, `tasks/current.md` e `handoffs/latest.md` (com cêÂ³pia datada em `handoffs/history/`).
 - **Regras com nêÂ­vel de permissêÂ£o e registro de falhas:** N0 (sêÂ³ conversa) atêÂ© N4 (age sozinho, sem aviso), e um `FALHAS.md` com uma linha por erro; o erro que repete vira regra fixa ou gancho.
 - **Skills, Tools e Agentes:** gatilho claro em cada skill, nêÂ­vel de permissêÂ£o em cada conexêÂ£o, modelo escolhido num arquivo sêÂ³, e um segundo revisor antes do que êÂ© importante sair.
-- **Opcional, depois dos Agentes:** uma pasta `longrun/` com objetivo e prova de pronto para o OS trabalhar horas sozinho ([kit ExecuêÂ§êÂ£o Longa](https://inematds.github.io/execucao-longa/guia/)).
+- **Opcional, depois dos Agentes:** uma pasta `longrun/` com objetivo e prova de pronto para o OS trabalhar horas sozinho ([kit ExecuêÂ§êÂ£o Longa](https://linnoff88-dev.github.io/arckhe-/guia/)).
 
-Curso completo com todos esses pontos: [Engenharia de Sistemas Operacionais de IA (AIOS)](https://inematds.github.io/oscoach/).
+Curso completo com todos esses pontos: [Engenharia de Sistemas Operacionais de IA (AIOS)](https://linnoff88-dev.github.io/arckhe-/).
 
 ---
 
