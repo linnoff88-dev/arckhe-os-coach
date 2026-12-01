@@ -7,12 +7,12 @@
 # /os-coach
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
-ê°Å¸âË **Guia visual (landing + passo a passo):** [linnoff88-dev.github.io/arckhe-os-coach](https://linnoff88-dev.github.io/arckhe-/)
+ê°Å¸âË **Guia visual (landing + passo a passo):** [https://linnoff88-dev.github.io/arckhe-os-coach](https://linnoff88-dev.github.io/arckhe-/)
 
 > **O que êÂ© isto, em uma frase:** uma skill do Claude Code que pega na sua mêÂ£o e te guia, passo a passo, na construêÂ§êÂ£o do seu prêÂ³prio **OS agêÂªntico** (um sistema operacional feito de arquivos, que entende o seu objetivo e trabalha por vocêÂª), uma camada de cada vez, dentro de qualquer pasta. VocêÂª nêÂ£o precisa saber programar. A skill faz o trabalho têÂ©cnico. VocêÂª sêÂ³ toma as decisêÂµes.
 
@@ -251,6 +251,6 @@ Pode, e deve. Os arquivos sêÂ£o seus. Edite-os direto, entêÂ£o rode `/
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
