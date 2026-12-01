@@ -146,7 +146,7 @@ Offer to actually harvest and distill if they have the material ready. Note in `
 
 **Analogy:** Leaving a contractor alone for the day: you agree on what "finished" looks like and how they will prove it, they keep a notebook of where they are, and they call you if they get stuck three times.
 
-**You build (only if asked):** a `longrun/<date>-<slug>/` folder with `goal.md` (one-sentence result + checks written as `command → expected output`, covering it works, nothing else broke, and it did not touch what it should not), `state.md`, `plan.md` and `progress.md`. Stop-and-call-the-human rules: three cycles without measurable progress, repeating "I'll finish and commit" without finishing, or a third context compaction. Full kit: https://linnoff88-dev.github.io/arckhe-/guia/
+**You build (only if asked):** a `longrun/<date>-<slug>/` folder with `goal.md` (one-sentence result + checks written as `command → expected output`, covering it works, nothing else broke, and it did not touch what it should not), `state.md`, `plan.md` and `progress.md`. Stop-and-call-the-human rules: three cycles without measurable progress, repeating "I'll finish and commit" without finishing, or a third context compaction. Full kit: https://linnoff88-dev.github.io/arckhe-os-coach/guia/
 
 **Done-check:** `goal.md` cannot be satisfied by a shortcut (e.g. "0 failures AND at least N tests AND tests folder untouched", not just "0 failures").
 
