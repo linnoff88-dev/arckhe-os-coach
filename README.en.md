@@ -6,7 +6,7 @@
 
 # /os-coach
 
-📘 **Visual guide (landing + walkthrough):** [https://linnoff88-dev.github.io/arckhe-os-coach/arckhe-os-coach](https://linnoff88-dev.github.io/arckhe-os-coach/arckhe-/)
+📘 **Visual guide (landing + walkthrough):** [https://linnoff88-dev.github.io/arckhe-os-coach/arckhe-os-coach](https://linnoff88-dev.github.io/arckhe-os-coach/)
 
 A Claude Code skill that hand-holds a non-technical person through building their own **agentic OS**, one layer at a time, in whatever folder they run it in. It does the technical work for them. They make the decisions.
 
@@ -74,7 +74,7 @@ The six layers are the same. Coaching and the audit now check for what the ARCKH
 - **Skills, Tools and Agents:** a clear trigger on each skill, a permission level on each connection, the model chosen in one file, and a second reviewer before anything important ships.
 - **Optional, after Agents:** a `longrun/` folder with a goal and proof of done so the OS can work alone for hours ([Long-run kit](https://linnoff88-dev.github.io/arckhe-os-coach/guia/)).
 
-Full course covering all of this: [AI Operating Systems Engineering (AIOS)](https://linnoff88-dev.github.io/arckhe-os-coach/arckhe-/en/).
+Full course covering all of this: [AI Operating Systems Engineering (AIOS)](https://linnoff88-dev.github.io/arckhe-os-coach/en/).
 
 ---
 

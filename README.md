@@ -78,7 +78,7 @@ As seis camadas são as mesmas. O treino e a auditoria passaram a cobrar o que o
 - **Skills, Tools e Agentes:** gatilho claro em cada skill, nível de permissão em cada conexão, modelo escolhido num arquivo só, e um segundo revisor antes do que é importante sair.
 - **Opcional, depois dos Agentes:** uma pasta `longrun/` com objetivo e prova de pronto para o OS trabalhar horas sozinho ([kit Execução Longa](https://linnoff88-dev.github.io/arckhe-os-coach/guia/)).
 
-Curso completo com todos esses pontos: [Engenharia de Sistemas Operacionais de IA (AIOS)](https://linnoff88-dev.github.io/arckhe-os-coach/oscoach/).
+Curso completo com todos esses pontos: [Engenharia de Sistemas Operacionais de IA (AIOS)](https://linnoff88-dev.github.io/arckhe-os-coach/).
 
 ---
 
