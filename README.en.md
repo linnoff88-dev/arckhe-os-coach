@@ -6,7 +6,7 @@
 
 # /os-coach
 
-📘 **Visual guide (landing + walkthrough):** [https://linnoff88-dev.github.io/arckhe-os-coach/arckhe-os-coach](https://linnoff88-dev.github.io/arckhe-os-coach/)
+📘 **Visual guide (landing + walkthrough):** [https://linnoff88-dev.github.io/arckhe-os-coach/guia/](https://linnoff88-dev.github.io/arckhe-os-coach/guia/)
 
 A Claude Code skill that hand-holds a non-technical person through building their own **agentic OS**, one layer at a time, in whatever folder they run it in. It does the technical work for them. They make the decisions.
 
